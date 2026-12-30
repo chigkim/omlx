@@ -896,7 +896,9 @@
                                         <label class="text-sm text-neutral-700">{{ t('settings.cache.compression') }}</label>
                                         <p class="text-xs text-neutral-400 mt-0.5">{{ t('settings.cache.compression_hint') }}</p>
                                     </div>
-                                    <button type="button" @click="globalSettings.cache.cache_compression = !globalSettings.cache.cache_compression"
+                                    <button type="button"
+                                            :aria-label="window.t('settings.cache.compression')"
+                                            @click="globalSettings.cache.cache_compression = !globalSettings.cache.cache_compression"
                                             :class="globalSettings.cache.cache_compression ? 'bg-black' : 'bg-neutral-200'"
                                             role="switch"
                                             :aria-checked="globalSettings.cache.cache_compression ? 'true' : 'false'"
